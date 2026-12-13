@@ -4,8 +4,7 @@
 🎓 - Atuamente me qualificando em Pyhton 
 
 🍀 Sobre Mim 🍀
-  Sou Do Rio de janeiro, Belford Roxo, tenho 26 anos, atualmente moro com meu pai
+  Sou Do Rio de janeiro, Belford Roxo, tenho 27 anos, atualmente moro com meu pai
   
-  trabalho com GNV. Todo tempo livre que tenho, tento aprender um pouco sobre programação.
-- Tenho como Objetivo, dominar o Python ao nível junior até o final do ano e conseguir um
-  estágio na área.
+  trabalho com Refrigeração. Todo tempo livre que tenho, tento aprender um pouco sobre programação.
+- Tenho como Objetivo, atuar no mercado financeiro através da área T.I ☺️
